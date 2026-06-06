@@ -1,0 +1,1 @@
+function i(t,{showSymbol:r=!0,decimals:o=2}={}){const n=Number(t);if(isNaN(n))return r?"¥--":"--";const e=n.toFixed(o);return r?`¥${e}`:e}function u(t){return t>=1e4?`${(t/1e4).toFixed(1)}万`:t.toLocaleString("zh-CN")}export{u as a,i as f};
